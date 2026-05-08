@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "475369414244",
+    "project_id": "lost-found-e3456",
+    "storage_bucket": "lost-found-e3456.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:475369414244:android:204cff50dc85fc50fa4971",
+        "android_client_info": {
+          "package_name": "com.brayo.lostfound"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTm1534y_n-LeyUQhnue-HRB8mJ61RTfM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
